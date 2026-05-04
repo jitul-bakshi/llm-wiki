@@ -1,0 +1,810 @@
+{
+  "fetched_at": "2026-05-04T11:00:05.821933Z",
+  "socialpilot_context": "SocialPilot Product Feature Context\nSource: Compiled from socialpilot.co (fetched 2026-04-24)\nProducts covered: SocialPilot (Social Media Management) | Reviews & Listings (Online Reputation Management)\nProduct 1: SocialPilot \u2014 Social Media Management & Scheduling\n1. Publishing & Scheduling\nIntuitive Post Composer \u2014 Create, edit, and publish posts across multiple platforms from a single dashboard with auto-save, swift media addition, multi-account selection, and custom field automation.\nPost Preview \u2014 View how posts will appear on each social platform before publishing.\nAutomated Post Scheduler \u2014 Publish automatically at optimal times based on audience behavior analytics.\nAI-Suggested Timing \u2014 AI recommends best publish times to maximize visibility and engagement.\nQueue Schedules \u2014 Replicate posting time templates across multiple accounts at scale.\nBulk Schedule \u2014 Import and schedule up to 500 posts at once via CSV file.\nBulk Edit \u2014 Modify multiple scheduled posts together before publishing.\nContent Calendar \u2014 Visual calendar view of all scheduled posts with drag-and-drop rescheduling.\nRepeat Posts \u2014 Schedule recurring posts on daily, weekly, or monthly cycles.\nFirst Comment \u2014 Schedule the first comment alongside a post to boost engagement.\nTags \u2014 Categorize posts by campaign, client, or content type for easy filtering.\nCustom Fields \u2014 Add metadata to posts for organization and filtering.\nUTM Tracking \u2014 Configure UTM parameters directly inside the composer.\nSaved Mention Groups \u2014 Store frequently used @mentions for quick reuse.\nContent Library \u2014 Save and reuse images, videos, captions, and hashtag groups.\nChatGPT Integration \u2014 Plan, create, and publish directly from ChatGPT.\n2. AI Pilot\nCaption Generator \u2014 Create platform-specific captions quickly using AI.\nBrand Voice Customization \u2014 Maintain consistent tone for each client across platforms.\nHashtag Suggestions \u2014 Automatically find relevant hashtags for posts.\nContent Variations \u2014 Generate multiple versions of a post for A/B use.\nPost Repurposing \u2014 Convert long-form content (blogs, videos) into weekly social posts.\nMultilingual Content \u2014 Create and translate content into 10+ languages automatically.\nTone Adjustment \u2014 Adjust post tone (formal, casual, witty, etc.) via AI.\n3. Collaboration & Approvals\nRole-Based Permissions \u2014 Control what each user can view, create, or publish.\nDraft Sharing \u2014 Work collectively on draft content before publishing.\nApprovals On-The-Go \u2014 Mobile-friendly approval and feedback workflow.\nPending Approval Reminders \u2014 Automated notifications for approvals that are stuck.\nDuplicate Prevention \u2014 Prevent team members from duplicating each other's work.\n4. Engagement (Social Inbox)\nUnified Social Inbox \u2014 Manage messages, comments, and mentions from LinkedIn, Facebook, and Instagram in one place.\nSocial Inbox Automation \u2014 Auto-reply to DMs and comments based on rules.\nAI-Powered Responses \u2014 Use AI to refine replies for clarity, professionalism, and brand voice alignment.\nMessage Organization \u2014 Sort by priority; use tags and notes to track conversation context.\nBulk Actions \u2014 Mark multiple conversations as read or tagged simultaneously.\nTeam Collaboration on Inbox \u2014 Assign conversations to team members for faster resolution.\nAccount Grouping \u2014 Group accounts by client for efficient multi-brand inbox management.\nReal-Time Notifications \u2014 Instant alerts when customers reach out.\nRich Media in Replies \u2014 Respond with emojis, images, and GIFs.\nMobile Inbox Access \u2014 Full inbox management via iOS and Android apps.\n5. Analytics & Reporting\nAnalytics Dashboard \u2014 Centralized view of performance metrics across all connected accounts.\nPost Performance Analytics \u2014 Individual post engagement, reach, and impression data.\nPage-Level Analytics \u2014 Aggregated metrics per social profile.\nBoosted Post Performance \u2014 Separate tracking of organic vs. paid post performance.\nAudience Demographics \u2014 Granular data on follower demographics and behavior.\nLocal Time Zone Tracking \u2014 View engagement data in audience local time for accurate analysis.\nHistorical Data \u2014 Access up to 2 years of account performance history.\nCustom Reports \u2014 Build personalized multi-platform reports with titles, text, and images.\nMulti-Account Reports \u2014 Combine metrics from multiple accounts into one cohesive report.\nReport Templates \u2014 Save reusable report layouts to speed up client delivery.\nReport Duplication \u2014 Clone and adapt existing reports for new clients.\nCompetitor Reports \u2014 Benchmark against competitor growth, posting frequency, and engagement.\nAutomated Report Scheduling \u2014 Set recurring automated delivery of reports.\nWhite Label Reporting \u2014 Branded PDF reports with agency logo, colors, and custom domain.\nCSV Export \u2014 Export report data in CSV format.\n6. White Label (Agency)\nWhite Label Platform \u2014 Fully branded interface with custom domain for agency clients.\nWhite Label Reporting \u2014 Client-facing branded PDF reports.\nClient Collaboration \u2014 Invite clients into a white-labeled workspace.\n7. Platform & Integrations\nSupported Social Networks: Facebook, Instagram, LinkedIn, Twitter/X, TikTok, Pinterest, Bluesky, Threads, YouTube, Google Business Profile.\nIntegrations: 20+ tools including ChatGPT, Zapier, Canva, and others.\nMobile Apps: Native iOS and Android apps for scheduling, inbox, and approvals.\nProduct 2: Reviews & Listings \u2014 Online Reputation Management\n1. Review Management\nUnified Reviews Dashboard \u2014 View and respond to reviews across all platforms and business locations from a single interface.\nMulti-Location Management \u2014 Handle reviews for multiple business locations simultaneously.\nPermission-Based Assignment \u2014 Assign specific businesses and locations to team members with appropriate access levels.\nAI-Powered Reply Automation \u2014 Auto-generate and send review responses based on customer sentiment in 40+ languages.\nResponse Templates \u2014 Pre-set reply templates for common review types and FAQs.\nSmart Filters & Tags \u2014 Filter by rating, platform, location, or sentiment to prioritize urgent reviews.\nHistorical Review Access \u2014 View and analyze reviews going back up to one year.\nReputation Tracking \u2014 Identify brand advocates and loyal customers for targeted engagement.\nNegative Feedback Management \u2014 Route unhappy customers to a private feedback page before issues go public.\nCampaign Analytics \u2014 Track delivery status, open rates, and click-through rates for review collection campaigns.\n2. Review Generation\nAutomated Review Request Campaigns \u2014 Set up campaigns that automatically request reviews from every new customer.\nMulti-Channel Outreach \u2014 Send review requests via email and SMS (Twilio integration).\nQR Code Generation \u2014 Create branded QR codes for in-person review collection with customizable alerts.\nMulti-Segment Campaigns \u2014 Target specific customer groups; auto-update contact lists.\nBulk Contact Import \u2014 Import customer contacts via CSV from any CRM.\nDuplicate Prevention \u2014 Configure brand-level time intervals to prevent customers from receiving repeat requests across multiple concurrent campaigns.\nCustom Feedback Forms \u2014 Design branded pre-review feedback forms to capture service gaps before ratings go public.\nCampaign Templates \u2014 Reuse proven campaign designs across clients and locations.\nDefault Campaign Settings \u2014 Set global defaults for timing, branding, and feedback preferences that apply automatically to all new campaigns.\nPerformance Analytics \u2014 Access historical delivery and engagement data per campaign to compare effectiveness.\n3. Review Marketing\nSocial Media Review Sharing \u2014 Publish customer reviews as social media posts to build trust and attract new customers.\nWebsite Review Widgets \u2014 Embed reviews on websites in customizable formats: grids, carousels, and badges.\nSEO Optimization \u2014 Reviews auto-sync to website every 24 hours, providing keyword-rich content to improve search rankings.\nReview Filtering for Display \u2014 Select which reviews to showcase by applying rating or sentiment filters.\nWidget Customization \u2014 Adjust layouts, colors, and fonts to match brand design.\n4. Listing Management\nBusiness Listing Creation & Management \u2014 Create and manage listings across multiple platforms and locations.\nSupported Platforms \u2014 Google Business Profile, Google Maps, Google Assistant, Waze, Gemini (Google AI), Facebook.\nBatch Updates \u2014 Update listing information across all locations at once for multi-location brands.\nRapid Verification \u2014 Streamlined process for verifying listings quickly.\nStar Rating Improvement \u2014 Tools designed to systematically improve average star ratings across listings.\n5. Team & Agency Capabilities\nMulti-User Access \u2014 Role-based team management for agencies handling multiple brands.\nMulti-Brand Support \u2014 Manage unlimited brands with client collaboration features.\nWhite Label Options \u2014 Customizable review request invitations and landing pages with agency branding.\nCRM Integration \u2014 Connect 100+ tools via Zapier.\nClient Collaboration \u2014 Invite clients to collaborate within the platform.\nSummary Comparison\n| Capability | SocialPilot (SMM) | Reviews & Listings |\n|---|---|---|\n| AI features | Caption gen, brand voice, repurposing, multilingual | AI reply automation (40+ languages) |\n| Scheduling | Full scheduling suite | Review request campaign scheduling |\n| Analytics | Social performance analytics, competitor reports | Campaign analytics, reputation tracking |\n| White label | Platform + reporting | Branded invitations + landing pages |\n| Multi-location | Multi-account management | Multi-location listing + review management |\n| Integrations | 20+ (Canva, ChatGPT, Zapier) | Zapier (100+ tools), Twilio (SMS) |\n| Mobile app | iOS + Android | Not specified |",
+  "raw_rows": [
+    {
+      "id": "3566121e-1f7a-8102-b230-eec66d71adf2",
+      "name": "Schedule Instagram stories",
+      "body": "",
+      "email": "juliasp@priorityrecruitment.co.uk",
+      "plan": "Small - Team - V5",
+      "date": "2023-03-01"
+    },
+    {
+      "id": "3566121e-1f7a-8102-b6e5-e65b0644e867",
+      "name": "Mastodon integration",
+      "body": "Being able to post to Mastodon using SocialPilot if Twitter goes the way of MySpace.",
+      "email": "owner@isaacthorne.com",
+      "plan": "Professional - Yearly - V5",
+      "date": "2022-11-17"
+    },
+    {
+      "id": "3566121e-1f7a-8108-b5bd-c81b4e6d88a7",
+      "name": "Hey Rachel,\n\nIs there an option to see your live Instagram feed on the app? \n\nTh...",
+      "body": "Hey Rachel,\n\nIs there an option to see your live Instagram feed on the app? \n\nThanks,\nShekinah\n\n\nOn Wed, 31 May 2023 at 11:04 am, Rachel From SocialPilot &lt;support@socialpilot.co&gt; wrote:\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nHi Shekinah,\n \nJust wanted to check in since you're halfway through your SocialPilot trial. I hope you're finding the platform helpful and that it's been making a positive impact on your social media management.\n \nIn case you haven't had a chance to explore SocialPilot fully, here are some features that might be helpful for you:\n\nBulk Schedule: Schedule up to 500 posts at once with just a CSV file. Try it out. \nPost Composer: Use SocialPilot's power packed post composer to craft that perfect social media post with features like first comment, hashtags, mentions and built in image editor.\nAnalytics: Track your social media performance and modify your content plan with analytics. Try it out.\n\n \nIf you have any questions or need help with anything, just let us know. We're just an email away.\n\n\n\n\n\n\n\n\n\n\n\n\n \n \nBest,\nRachel Moore\n\n\n\n\n\n\n\n\n\n\n\n\nIf you don't want to hear from me, please\nunsubscribe\nhere.",
+      "email": "content@thesantelmogroup.com.au",
+      "plan": "Professional V10 - Monthly",
+      "date": "2023-06-02"
+    },
+    {
+      "id": "3566121e-1f7a-8109-961d-de1a7b885477",
+      "name": "Subject : Analytics no longer shows my Twitter data   SocialPilot   email  suppo...",
+      "body": "Subject : Analytics no longer shows my Twitter data   SocialPilot   email  support@socialpilot.co   Customer ID\u2014 6obqmTfQF6LP4ybKDear Support,   I have been using SocialPilot for a few months now.   I have only connected to Twitter. Generally speaking I have, in the past, been able to see Twitter Analytics.   However when I now look at Analytics I do not see a menu item for Twitter. It seems those Analytics have disappeared along with the history.   How do I get my Twitter Analytics and history back?  Note that my last Invoice was 27 June 2023.Regards,   Peter Evans",
+      "email": "pgevans@melbpc.org.au",
+      "plan": "Professional V10 - Monthly",
+      "date": "2023-07-07"
+    },
+    {
+      "id": "3566121e-1f7a-8109-97b1-d04e6bae9b26",
+      "name": "We were not sure if you software has social listening and if you do, how we set ...",
+      "body": "We were not sure if you software has social listening and if you do, how we set that up.",
+      "email": "info@infinitemarketingnweb.com",
+      "plan": "Agency+ V10 - Monthly",
+      "date": "2023-02-03"
+    },
+    {
+      "id": "3566121e-1f7a-810a-8751-ed9affd460ad",
+      "name": "Upload video pin for Pinterest (mp4)",
+      "body": "I can't plan video's for Pinterest",
+      "email": "fleur@studiodani.nl",
+      "plan": "Team Member",
+      "date": "2023-01-12"
+    },
+    {
+      "id": "3566121e-1f7a-810a-9951-e813f8d9bc82",
+      "name": "Make calendar expandable in 10-15 minute increments. I can't schedule 30 accounts to all go off within one hour of each other if I have 6PM or 7PM as my only choices....",
+      "body": "More accurate timing of post scheduling.",
+      "email": "cgallatin1@gmail.com",
+      "plan": "Growth Hacker",
+      "date": "2022-08-09"
+    },
+    {
+      "id": "3566121e-1f7a-810b-84cb-fec7cd3c866f",
+      "name": "1) It would be amazing if you could also customize the Pinterest post like you do with the other social media.\n2) Posting directly to TikTok without the need for your Android app would be amazing (like Buffer)",
+      "body": "When I need to customize Pinterest posts, I'm forced to post them separately because your editor doesn't have support it.",
+      "email": "giannis.belesis@gmail.com",
+      "plan": "Small Team V8 - Monthly",
+      "date": "2022-08-09"
+    },
+    {
+      "id": "3566121e-1f7a-810c-aa8f-c6bc19ee17d2",
+      "name": "cuttly URL shortener",
+      "body": "Use URL shortener cuttly in posts",
+      "email": "anti-piracy@karg-und-petersen.de",
+      "plan": "Professional V2 - $300/Year - 25 Accounts",
+      "date": "2023-04-17"
+    },
+    {
+      "id": "3566121e-1f7a-810d-bca6-c7c26d91ecfc",
+      "name": "Hello, \n\nwe switched from CloudCampaign to SocialPilot. We miss the grid preview...",
+      "body": "Hello, \n\nwe switched from CloudCampaign to SocialPilot. We miss the grid preview feature so much. It is very important to be able to plan the feed of our clients professionally.\n\nDo you have a feature like this planned soon? \n\nBest regards, \nTobias",
+      "email": "tobias.reiber@coalo.de",
+      "plan": "White Label V9 - Monthly",
+      "date": "2023-01-23"
+    },
+    {
+      "id": "3566121e-1f7a-8110-8995-fcfb1b9c16ec",
+      "name": "Alllow for 1st commenting on LinkedIn and Facebook - just Instagram.",
+      "body": "Alllow for 1st commenting on LinkedIn and Facebook - just Instagram.",
+      "email": "kak@kakvarley.com",
+      "plan": "Agency V3 - $1200/Year - 100 Accounts",
+      "date": "2022-05-06"
+    },
+    {
+      "id": "3566121e-1f7a-8111-81f3-d9063119c0d2",
+      "name": "Are you adding Threads to the platform",
+      "body": "Are you adding Threads to the platform",
+      "email": "socialmedia@breakthesilencedv.org",
+      "plan": "",
+      "date": "2023-07-10"
+    },
+    {
+      "id": "3566121e-1f7a-8111-bb78-d4bdb3b3d749",
+      "name": "Name: James QuinPhone: I have a specific requirement. I have a list of target co...",
+      "body": "Name: James QuinPhone: I have a specific requirement. I have a list of target company names that I would  like to try and match on LinkedIn and automate from thereon. Am I able to enter a list of prospect company names that can be matched on LinkedIn?",
+      "email": "jamespquin@gmail.com",
+      "plan": "",
+      "date": "2022-04-27"
+    },
+    {
+      "id": "3566121e-1f7a-8112-a080-f6fc6862f2d9",
+      "name": "Hi, currently running a trial of your software - is there a way to protect the a...",
+      "body": "Hi, currently running a trial of your software - is there a way to protect the account with MFA/Multi-Factor Authentication - this is a big deal for us.\n\nThanks\nChris",
+      "email": "services@sbsit.co.uk",
+      "plan": "Professional V9 - Monthly",
+      "date": "2023-01-03"
+    },
+    {
+      "id": "3566121e-1f7a-8116-baa7-ceea2bb40b91",
+      "name": "Your app needs a search function so older posts can be found for reposting",
+      "body": "Struggle to find older posts. For example I promote airfryers. They come into stock at Very and Ninja at random times. I need to be quick. I have to scroll til I find the previous post or create a new onme",
+      "email": "admin@savvydealsuk.com",
+      "plan": "Small Team V8 - Yearly",
+      "date": "2023-01-10"
+    },
+    {
+      "id": "3566121e-1f7a-8118-af14-cad7ba08a2ec",
+      "name": "Hello! I was wondering if Social Pilot offers social listening as a feature, or ...",
+      "body": "Hello! I was wondering if Social Pilot offers social listening as a feature, or if I would need to use another program for that. Thanks!",
+      "email": "ksanchez@countonthomason.com",
+      "plan": "",
+      "date": "2023-02-02"
+    },
+    {
+      "id": "3566121e-1f7a-811c-b29f-d8f2ecd36118",
+      "name": "I would like to add white labeling to my account, Jimit had discussed with me a few months back that this would be possible.",
+      "body": "I would like to add white labeling to my account, Jimit had discussed with me a few months back that this would be possible.",
+      "email": "apps@styleclickmedia.com",
+      "plan": "Agency V1",
+      "date": "2023-01-01"
+    },
+    {
+      "id": "3566121e-1f7a-811d-898e-f499ebf45856",
+      "name": "Hey,\n\nI have a Twitter Blue account and can post tweets longer than the usual tw...",
+      "body": "Hey,\n\nI have a Twitter Blue account and can post tweets longer than the usual tweet limit.\n\nDoes SocialPilot allow me to do this? Right now I see the usual tweet character limit.\n\nThanks!",
+      "email": "jono@jonobacon.com",
+      "plan": "Professional V8 - Monthly",
+      "date": "2023-05-26"
+    },
+    {
+      "id": "3566121e-1f7a-811d-8e48-da6d6361692d",
+      "name": "Dear Socialpilot Support,\n\nI am writing to inquire about the LinkedIn Carousels ...",
+      "body": "Dear Socialpilot Support,\n\nI am writing to inquire about the LinkedIn Carousels feature and when it will be implemented on your platform. I have been using Socialpilot for my social media marketing needs, and I am extremely satisfied with the services provided by your team.\n\nAs you may be aware, LinkedIn recently launched the Carousels feature, which allows users to showcase multiple images or videos in a single post. I believe this feature would be incredibly valuable for my marketing strategy, and I am eager to incorporate it into my LinkedIn content.\n\nTherefore, I would appreciate it if you could provide me with any information on when the LinkedIn Carousels feature will be available on Socialpilot. I understand that you may not have a specific timeline yet, but any details you can provide would be greatly appreciated.\n\nThank you for your prompt attention to this matter. I look forward to hearing back from you soon.\n\nBest regards,\n\nAngus\n\n--\n\nAngus Sewell\nbleusquare.com\n(512) 960-5965",
+      "email": "angus@bleusquare.com",
+      "plan": "Small Team V10 - Monthly",
+      "date": "2023-03-06"
+    },
+    {
+      "id": "3566121e-1f7a-811f-a12f-de281eb64599",
+      "name": "The ability to select or upload a thumbnail on scheduled Instagram videos",
+      "body": "When scheduling an Instagram video, the system automatically selected the first frame as the thumbnail. As a result, I schedule videos directly with Facebook Creator Studio.",
+      "email": "cester.lara@gmail.com",
+      "plan": "Small - Team - V5",
+      "date": "2022-03-31"
+    },
+    {
+      "id": "3566121e-1f7a-8124-bfbe-d6d90551cc40",
+      "name": "Are scheduled TikTok posts now posted automatically?",
+      "body": "Are scheduled TikTok posts now posted automatically?",
+      "email": "nathanieljack75@gmail.com",
+      "plan": "Professional V3 - $30/Month - 25 Accounts",
+      "date": "2022-05-03"
+    },
+    {
+      "id": "3566121e-1f7a-8127-9483-f09a6e6a2244",
+      "name": "Error handling - API limits for posting on Linkedin are not errors, posts are just added back into the queue.",
+      "body": "When you hit an API limit on Linkedin it returns a response saying member limit reached etc... These then show up as errors and need to be re-queued. They appear to re-queue in a bulk fashion causing them to get errored again until eventually the posts run dry and they can get posted.",
+      "email": "nathaniel@fupping.media",
+      "plan": "Studio - V5",
+      "date": "2023-01-16"
+    },
+    {
+      "id": "3566121e-1f7a-8130-8d06-f897d06235da",
+      "name": "The ability to post to alignable",
+      "body": "I'd like to include Alignable in posting abilities",
+      "email": "cgroves@misfitinteractive.com",
+      "plan": "Agency V3 - $100/Month - 100 Accounts",
+      "date": "2022-08-17"
+    },
+    {
+      "id": "3566121e-1f7a-8131-81e2-e78030a485a7",
+      "name": "Is it possible to add GMB review reply?",
+      "body": "I have to go to GMB dashboard for giving reply to reviews.",
+      "email": "hello@mindstory.in",
+      "plan": "",
+      "date": "2022-03-22"
+    },
+    {
+      "id": "3566121e-1f7a-8131-a5e0-f8c9a5ac7898",
+      "name": "1) To be able to post more than 4 images to Instagram2) To be able to set a date range for Instagram analytics3) To be able to tag products in Facebook & Instagram posts with shops4) To be able to provide feedback/comments on posts that are sent to me for approval",
+      "body": "Overall workflow improvement and better service for my clients. As of now, we switch back and forth between SocialPilot and Facebook Creator Studio to get things done and I would prefer to not have to do that if I'm paying $100/month for SocialPilot.",
+      "email": "shawna@cibolocreativemediaco.com",
+      "plan": "",
+      "date": "2022-01-14"
+    },
+    {
+      "id": "3566121e-1f7a-8132-aca6-e9c1e3d74257",
+      "name": "I would like to see the selection of accounts be changed so that one might have permanent selections. That is, I would be able to lock-in the social media selections that I use consistently rather than having to make a selection with every post.",
+      "body": "Save time by having preferred social outlets preselected.",
+      "email": "greg.poole@gmail.com",
+      "plan": "Professional V1",
+      "date": "2022-04-21"
+    },
+    {
+      "id": "3566121e-1f7a-813a-8e20-e2f661f583c6",
+      "name": "hi.. your software dont have auto comment ?",
+      "body": "hi.. your software dont have auto comment ?",
+      "email": "aarti.garchar54@gmail.com",
+      "plan": "Professional V10 - Monthly",
+      "date": "2023-04-05"
+    },
+    {
+      "id": "3566121e-1f7a-813b-8e5d-e85e8d23c4cb",
+      "name": "Customised Report and Need Analytics of Instgram for 180 days",
+      "body": "We were not able to take report for more than 90 days.",
+      "email": "srimathy@opendesigns.in",
+      "plan": "Agency V8 - Monthly",
+      "date": "2022-12-20"
+    },
+    {
+      "id": "3566121e-1f7a-813e-80a9-dfa830de1014",
+      "name": "Name: Archer HornerPhone: Hello, My name is Archer Horner and I've been browsing...",
+      "body": "Name: Archer HornerPhone: Hello, My name is Archer Horner and I've been browsing your service SocialPilot. I work with a very large board gaming company and I\u2019d like to know a bit more about your services. I\u2019m looking for an omnichannel communications tool that can easily cover BoardGameGeek, Facebook, Amazon, Kickstarter, Backerkit, our personal website, and emails as well as the obvious social media platforms such as Twitter, Facebook, Instagram, Tik Tok, and so forth. Are these services your platform can cover? I\u2019d like all of these channels in one place to pull all of the comments, mentions, @\u2019s, and so forth into one hub.Best,Archer",
+      "email": "archerchorner@gmail.com",
+      "plan": "",
+      "date": "2022-09-12"
+    },
+    {
+      "id": "3566121e-1f7a-8140-9997-e21002143273",
+      "name": "Posting Schedule Template",
+      "body": "I have to manually schedule the posts. I would like to be able to create a posting schedule template that I can apply to one post in one click. For example -- if we have an event that is one month away, I'd like to be able to create the post then click on the posting schedule that I would have created called \"Events One Month Out\" which would include a pre-set schedule of posts.",
+      "email": "info@hawksandreed.com",
+      "plan": "",
+      "date": "2022-01-28"
+    },
+    {
+      "id": "3566121e-1f7a-8142-b7d1-fe58a16fe881",
+      "name": "bulk schedule tiktok",
+      "body": "",
+      "email": "leif@smile.no",
+      "plan": "Studio V8 - Monthly",
+      "date": "2022-12-21"
+    },
+    {
+      "id": "3566121e-1f7a-8145-9ee1-c66a598981ea",
+      "name": "I have a client who needs to integrate posts with shopify. Does socialpilot has ...",
+      "body": "I have a client who needs to integrate posts with shopify. Does socialpilot has this capability?",
+      "email": "kim@savvydigitalfw.com",
+      "plan": "Small Team V8 - Monthly",
+      "date": "2023-02-09"
+    },
+    {
+      "id": "3566121e-1f7a-8148-994a-d68a768e8a8f",
+      "name": "Do you have a feature that can automatically send messages on LinkedIn?",
+      "body": "Do you have a feature that can automatically send messages on LinkedIn?",
+      "email": "felix.j@isubbie.com.au",
+      "plan": "",
+      "date": "2023-01-06"
+    },
+    {
+      "id": "3566121e-1f7a-814a-9401-d1144b393b47",
+      "name": "Possibility to publish hidden posts on Facebook (Dark posts)",
+      "body": "",
+      "email": "hello@kotula.pro",
+      "plan": "Small - Team - V5",
+      "date": "2022-03-23"
+    },
+    {
+      "id": "3566121e-1f7a-814e-89e5-ecd35b647319",
+      "name": "Aggregated performance review for all connected accounts.",
+      "body": "As a Social Media Manager for a hotel chain managing many hotel accounts, sometimes I have to provide comparison report to my superior for our hotels' performance across the brand.",
+      "email": "smm2@swiss-belhotel.com",
+      "plan": "Studio - V5",
+      "date": "2021-05-06"
+    },
+    {
+      "id": "3566121e-1f7a-814f-8232-e24c97f98cd4",
+      "name": "Integration with Integromat (similar to Zapier), or as an alternative, access to upload API's would be fantastic.  If there were upload API's available then this would be a massive step forward in processing power for customers familiar with such tools.",
+      "body": "Trying to create workflows to cater for all the social media accounts I have.  Zapier exists but is not sufficient for my needs, and have found Integromat an all-round better workflow solution.  Kind Regards, David",
+      "email": "info@darkstories.com.au",
+      "plan": "Small Team V3 - $50/Month - 50 Accounts",
+      "date": "2022-01-29"
+    },
+    {
+      "id": "3566121e-1f7a-8154-b574-dcf0e953c5ce",
+      "name": "Able to schedule posts with collaborators.",
+      "body": "Most of my posts are now collaborations but you can't schedule them so I am no longer using social pilot however, would continue to use if I could schedule posts that allow me to invite a collaborator.",
+      "email": "reception@laceywest.com.au",
+      "plan": "Small Team V8 - Monthly",
+      "date": "2023-04-09"
+    },
+    {
+      "id": "3566121e-1f7a-815a-8f27-d4aeed3eccb5",
+      "name": "Necesito recuperar la visualizaci\u00f3n del calendario por d\u00edas y horas, como estaba en la versi\u00f3n anterior. Muchas gracias.",
+      "body": "",
+      "email": "elena@eurocesped.com",
+      "plan": "Agency V2 - $100/Month - 100 Accounts",
+      "date": "2022-02-09"
+    },
+    {
+      "id": "3566121e-1f7a-815e-90a0-df6973a9bee2",
+      "name": "I have not been able to access your software all evening, is there a problem wit...",
+      "body": "I have not been able to access your software all evening, is there a problem with the app?\n\nMark\n\n\n\nMark Bradshaw\n\nFounder Promote News \n\n     \n                            \n\n\n\n\n\nT: \n\n\n+44 01746 218 290\n\n\n\n\nM: \n\n\n+44 07929 005 806\n\n\n\n\nE: \n\n\nmark@promote.news\n\n\n\n\nW: \n\n\nhttps://promote.news\n\n\n\n\n\nBook a demo https://calendly.com/mark-promote/30min",
+      "email": "mark@promote.news",
+      "plan": "Agency+ V10 - Monthly",
+      "date": "2023-05-10"
+    },
+    {
+      "id": "3566121e-1f7a-8161-934e-c48dede505de",
+      "name": "We use the inbox in SocialPilot to like messages we receive on Facebook. We have...",
+      "body": "We use the inbox in SocialPilot to like messages we receive on Facebook. We have three to four occurrences of Facebook restricting likes on comments &amp; stories after using SocialPilot to like three to four comments on Facebook. I keep reporting to Facebook that I think the restriction is wrong by stating that we use SocialPilot for our engagement but they still continue to restrict the account. This has only happened when we use the Facebook Inbox on SocialPilot to like the comments.",
+      "email": "tashaa@hobe.com",
+      "plan": "Small Team V8 - Yearly",
+      "date": "2023-05-31"
+    },
+    {
+      "id": "3566121e-1f7a-8162-9d81-e8492886e7b7",
+      "name": "Please add Next Door as an available platform",
+      "body": "",
+      "email": "dewildelaineproductions@gmail.com",
+      "plan": "Studio - V5",
+      "date": "2023-01-26"
+    },
+    {
+      "id": "3566121e-1f7a-8165-9931-cd6a85ea8d7f",
+      "name": "I continue to select videos from my canva account and I cannot get them to popul...",
+      "body": "I continue to select videos from my canva account and I cannot get them to populate in my drafts. It continues to convert it into an image. How do I get it to stop doing that?",
+      "email": "herosranch@gmail.com",
+      "plan": "Professional V8 - Monthly",
+      "date": "2022-09-09"
+    },
+    {
+      "id": "3566121e-1f7a-8166-a7c2-d675827962a4",
+      "name": "Collaboration Feature for Facebook and Instagram Creators",
+      "body": "no way to invite collaborators",
+      "email": "brian@foundtx.com",
+      "plan": "Agency V8 - Monthly",
+      "date": "2022-09-22"
+    },
+    {
+      "id": "3566121e-1f7a-8167-8d44-ce4f713926b1",
+      "name": "Is it possible to tag images on posts - for LinkedIn especially?",
+      "body": "Is it possible to tag images on posts - for LinkedIn especially?",
+      "email": "tracey@dancyenergy.com",
+      "plan": "Agency V10 - Monthly",
+      "date": "2023-06-26"
+    },
+    {
+      "id": "3566121e-1f7a-816a-96d1-ec6f66e2f124",
+      "name": "Hi \nCould you please make the thumbnail selection bigger? when I try to select a...",
+      "body": "Hi \nCould you please make the thumbnail selection bigger? when I try to select a thumbnail for reels they are cropped and so small I can't see what image am I selecting",
+      "email": "hassanadnan1997mind@gmail.com",
+      "plan": "",
+      "date": "2022-09-25"
+    },
+    {
+      "id": "3566121e-1f7a-816b-8a0a-c9a3b602d124",
+      "name": "1) Stories! It would be nice to schedule stories out ahead of time on both FB and IG.2) It would also be great if SocialPilot could identify the best times to post like Metricool does.",
+      "body": "",
+      "email": "KathrynMcClatchy@gmail.com",
+      "plan": "Professional - Yearly - V5",
+      "date": "2022-01-27"
+    },
+    {
+      "id": "3566121e-1f7a-8170-9f14-e029cabb50d4",
+      "name": "Notification of empty accounts",
+      "body": "If an account is empty, there should be a notification that alerts to that fact.",
+      "email": "eric@localresultmarketing.com",
+      "plan": "Small Team V3 - $50/Month - 50 Accounts",
+      "date": "2021-06-25"
+    },
+    {
+      "id": "3566121e-1f7a-817a-afd4-f585c701dc28",
+      "name": "Image library",
+      "body": "I have submitted this request before, but was wondering when this feature might be released.  I thought it was scheduled for earlier in the year, but it has not been released yet.  Just wanting to check on it and make sure it's still in the works.",
+      "email": "napoliooks@gmail.com",
+      "plan": "",
+      "date": "2021-08-23"
+    },
+    {
+      "id": "3566121e-1f7a-817b-acae-d96df3a36171",
+      "name": "There a way I can view the content of my social media channels in your applicati...",
+      "body": "There a way I can view the content of my social media channels in your application?",
+      "email": "rolston.miller@jamgroup.com",
+      "plan": "Agency V10 - Monthly",
+      "date": "2023-04-11"
+    },
+    {
+      "id": "3566121e-1f7a-817f-802e-c999eeb4ecd1",
+      "name": "As Instagram Story scheduling has now been approved for third-party platforms, w...",
+      "body": "As Instagram Story scheduling has now been approved for third-party platforms, will you be rolling this out soon for social pilot?\n\nPlease could you let us know as soon as possible with a date if you can.\n\nThanks\nKhaalisa Adam",
+      "email": "khaalisa@theconsultcentre.com",
+      "plan": "Downgrade",
+      "date": "2023-05-18"
+    },
+    {
+      "id": "3566121e-1f7a-8180-9611-e4cbad1d0a63",
+      "name": "When will TIK TOK posting become a. thing.",
+      "body": "We want to schedule to tik tok. ",
+      "email": "christian@estrocommunications.com",
+      "plan": "Small - Team - V5",
+      "date": "2022-06-06"
+    },
+    {
+      "id": "3566121e-1f7a-8187-9d12-e11828a821c6",
+      "name": "I would like to see rollup reports. Example for GMB we have three Denver stores. Would like to run a rollup of all of GMB for those stores.Also it would be nice to be able to run comparison reports.Most likely by Group. So look at Denver Area Stores vs Nashville Area Stores.",
+      "body": "Bench mark locations and groups and social media channels against each other.",
+      "email": "doug@fastfixco.com",
+      "plan": "Professional V2 - $300/Year - 25 Accounts",
+      "date": "2020-11-27"
+    },
+    {
+      "id": "3566121e-1f7a-818b-812d-e1a7b00874b8",
+      "name": "hi! I was wondering if you had a feature that made it possible to share linkedin...",
+      "body": "hi! I was wondering if you had a feature that made it possible to share linkedin connections among the accounts connected to socialpilot. Thank you!",
+      "email": "alara.turku@plusclouds.com",
+      "plan": "Team Member",
+      "date": "2023-07-19"
+    },
+    {
+      "id": "3566121e-1f7a-818e-a11a-e8c735429350",
+      "name": "Twitter Analytics (including monthly impressions)",
+      "body": "Looking to have complete Twitter analytics on Social Pilot so we don't have to log into different Twitter accounts.",
+      "email": "karishma.s@i-midastouch.com",
+      "plan": "Team Member",
+      "date": "2023-01-10"
+    },
+    {
+      "id": "3566121e-1f7a-8194-9f1a-df81e0827624",
+      "name": "Video thumbnail.",
+      "body": "We need to have a possibility to choose a video thumbnail. SocialPilot should have an option to choose thumbnail from WHOLE video or from first second or have a chance to upload it. \n\nWithout this option, it makes no sense to plan to post videos through SocialPilot. \n\nCan you help us? ",
+      "email": "mail@christopher-nachtwey.com",
+      "plan": "Small - Team - V5",
+      "date": "2022-09-21"
+    },
+    {
+      "id": "3566121e-1f7a-8194-b1de-c744a9900623",
+      "name": "bug",
+      "body": "error does not show all posts when I filter in Group and want to show a list view",
+      "email": "marketing@treebranchgroup.com",
+      "plan": "Agency V8 - Yearly",
+      "date": "2022-12-19"
+    },
+    {
+      "id": "3566121e-1f7a-819b-b511-c56d89dc6cd3",
+      "name": "Hi, how do I delete posts? My last instagram post was uploaded with SP watermark...",
+      "body": "Hi, how do I delete posts? My last instagram post was uploaded with SP watermarks and I cant have that, how do I delete it off the clients page through SP?",
+      "email": "kyle@tourismmarketingaustralia.au",
+      "plan": "Agency V10 - Monthly",
+      "date": "2023-04-25"
+    },
+    {
+      "id": "3566121e-1f7a-81a2-9ed9-ec0493fbcc2e",
+      "name": "In the pipeline would you consider adding Google Analytics, Google Ads, Facebook...",
+      "body": "In the pipeline would you consider adding Google Analytics, Google Ads, Facebook Ads, Search Console, Email integrations etc to the analytics function?",
+      "email": "euan@simplicity-marketing.co.uk",
+      "plan": "Downgrade",
+      "date": "2023-05-12"
+    },
+    {
+      "id": "3566121e-1f7a-81a3-a92b-d9f08270bbfb",
+      "name": "How can I do a twitter thread?",
+      "body": "How can I do a twitter thread?",
+      "email": "ebba.tilahune@bekawealth.com",
+      "plan": "Professional V8 - Monthly",
+      "date": "2022-09-01"
+    },
+    {
+      "id": "3566121e-1f7a-81a4-a01b-f5389f33e2a6",
+      "name": "Whenever I try to edit a post... it warns me that the image file is too large.  This seemingly happens every time... but in the older format, it almost never happened.  Perhaps the file size is reduced automatically by you, but the new format isn't taking that into consideration?  Needless to say, saving, editing size, resaving, and reuploading every post is super time consuming :(",
+      "body": "",
+      "email": "Dustin.Wales@Woodmans-Food.com",
+      "plan": "Business Plus",
+      "date": "2022-02-05"
+    },
+    {
+      "id": "3566121e-1f7a-81a5-8ce2-cc44070ab9a8",
+      "name": "Hi, does your fb ads agency account offer an open api? I would like to integrate...",
+      "body": "Hi, does your fb ads agency account offer an open api? I would like to integrate it with my crm software",
+      "email": "amir@trupathmarketing.com",
+      "plan": "",
+      "date": "2022-09-28"
+    },
+    {
+      "id": "3566121e-1f7a-81a5-abb1-d160de8d6e8f",
+      "name": "Analytics that pull an entire group into 1 reporting section. Individually is ok for a client that we might be managing 1 social network, but when we are managing 7 the statistical report would be so valuable when grouped together.",
+      "body": "Putting together End of the Month statistical analysis for all clients. We have heard from several clients for a long time, \"Can you give us an overall view of the social analytics instead of each social network individually? This is too much for us to review.\"Thanks for thinking about this. Cindy",
+      "email": "guru@outtatheboxmarketing.com",
+      "plan": "Small Team V1",
+      "date": "2021-06-01"
+    },
+    {
+      "id": "3566121e-1f7a-81a8-a34a-c0b1f51a5e1e",
+      "name": "Hi,\nI tried to check the website, but didn't find an answer. My question is: For...",
+      "body": "Hi,\nI tried to check the website, but didn't find an answer. My question is: For Instagram Business accounts, when I schedule a story, do I have the option to set it as a mobile reminder and not an auto-publish?\n\nI would like to be able to add location, hashtags, and all the other customization that I manually do. Also, I often plan stories that involve sharing the main feed post to stories and adding some text, gif, poll sticker, etc.\n\n\n\n\nWith gratitude,\nNikki\n\nNikki Childers\nMarketing Strategist and Content Editor\nC: 480-414-5364\nwww.NikkiChi.com\n\n\n\n\n\nOn May 18, 2023, at 9:30 AM, Rachel From SocialPilot &lt;rachel.moore@socialpilot.co&gt; wrote:\n\n\n\n\n\n\n\n\nGood Great news.\n\nYou've been longing for this feature. You've FINALLY got it! You can now post Instagram Stories to Instagram Business accounts directly from SocialPilot.\n\n\n\nWhat This Update Changes For You\n\n\n\nReminder-free/Notification-free Publishing\nDon't like reminders? No problem. Instagram Business accounts can NOW schedule and publish Stories DIRECTLY.\n\n\n\n\n\nMore Publishing Power\nInstagram Business accounts may now schedule and publish Stories with a single image or a single video.\n\n\n\nSCHEDULE AN INSTA STORY\n\nFAQs.\n\nI have an Instagram personal account. Does this update apply to me?\nNo. Instagram personal accounts will still receive mobile notifications before publishing Stories. Direct publishing is currently only available for Instagram Business profiles.\nWhat happens to all my scheduled reminders?\nLike before, a mobile reminder will be sent to you.\nCan I share Stories with multiple images?\nInstagram Business accounts can only publish a single image or video at the moment. If you wish to share Stories containing multiple images and/or videos, you must create multiple Stories. For instance, you would need to create 10 individual Stories if you wanted to post 10 different images.\n\n\n\n\u00a9 SocialPilot Technologies Inc., 340 S Lemon Ave, Walnut, CA 91789, United States. Unsubscribe",
+      "email": "nikki@nikkichi.com",
+      "plan": "Small Team V10 - Yearly",
+      "date": "2023-05-18"
+    },
+    {
+      "id": "3566121e-1f7a-81a9-8281-d1954ad8f908",
+      "name": "Manage posts on mobile version. Side bar has disappeared in new version!",
+      "body": "",
+      "email": "jack@50poundsocial.co.uk",
+      "plan": "",
+      "date": "2022-04-01"
+    },
+    {
+      "id": "3566121e-1f7a-81ac-a590-dc0e579808d9",
+      "name": "Posting to Blogger / Blogspot",
+      "body": "A feed posting or a hybrid with zapier iftt doesnt work well",
+      "email": "411start@gmail.com",
+      "plan": "Small Team V10 - Monthly",
+      "date": "2023-05-09"
+    },
+    {
+      "id": "3566121e-1f7a-81ad-ab5f-fea68f6cac85",
+      "name": "Should have a color of the posted calendar content vs. the ones about to be published. Sometimes color becomes more accessible to the eye to verify how much more content we need to schedule or the ones that might need a quick re-arrangement.",
+      "body": "This would allow managers to edit quickly and change and modify the contents without mistakes. The Red ones were already posted, so would be possible to make any changes? The green one would be the upcoming content. The blue ones are on schedule. Unfortunately, it is currently all one color making it harder to see which one is the exact content that needs to be changed. If a manager like me schedules over 100 pieces of content is hard to make changes. ",
+      "email": "camila@onrampfunds.com",
+      "plan": "Professional V7 - Monthly",
+      "date": "2022-12-08"
+    },
+    {
+      "id": "3566121e-1f7a-81ae-9620-f7636622a112",
+      "name": "Hello, I would like to know if Social pilot provides flexibility to schedule ins...",
+      "body": "Hello, I would like to know if Social pilot provides flexibility to schedule instagram reels?",
+      "email": "harsh.sanghvi@simulas.in",
+      "plan": "Small Team V3 - $600/Year - 50 Accounts",
+      "date": "2022-05-10"
+    },
+    {
+      "id": "3566121e-1f7a-81b0-9f5a-f7af0b1ec441",
+      "name": "I really want to have standing/recurrent content for a couple of days a week tha...",
+      "body": "I really want to have standing/recurrent content for a couple of days a week that comes back every single week. Is that possible?",
+      "email": "martin.kanaker@gmail.com",
+      "plan": "",
+      "date": "2023-05-10"
+    },
+    {
+      "id": "3566121e-1f7a-81b0-b608-e12ab036d875",
+      "name": "Dutch translation",
+      "body": "I think there is a great opportunity for the Dutch market.\nI will offer my language skills for free, to translate SocialPilot to Dutch.\nMaybe we can arrange some discount on my account in exchange for this work?",
+      "email": "marco@burnio.nl",
+      "plan": "Agency - Yearly - V5",
+      "date": "2022-05-23"
+    },
+    {
+      "id": "3566121e-1f7a-81b1-9830-c664becddacf",
+      "name": "Is it possible to print the calendar for the month on one page or share it with ...",
+      "body": "Is it possible to print the calendar for the month on one page or share it with others on my team who are not on SocialPilot can see what is scheduled.",
+      "email": "Crystal.McGinn@maryland.gov",
+      "plan": "",
+      "date": "2023-03-28"
+    },
+    {
+      "id": "3566121e-1f7a-81b1-9f90-e6e544be7528",
+      "name": "Add ai options",
+      "body": "",
+      "email": "chuck@sacramentocopy.com",
+      "plan": "Professional - Yearly - V5",
+      "date": "2023-05-17"
+    },
+    {
+      "id": "3566121e-1f7a-81b2-9517-cb326e9d9c7d",
+      "name": "Just wanted to confirm if you have a feature to assign a message to a collaborat...",
+      "body": "Just wanted to confirm if you have a feature to assign a message to a collaborator?",
+      "email": "maria@zafariinc.com",
+      "plan": "Team Member",
+      "date": "2023-01-13"
+    },
+    {
+      "id": "3566121e-1f7a-81b3-844c-d50b57e6caca",
+      "name": "Can you reply to Tweet or PM received in Twitter?",
+      "body": "Can you reply to Tweet or PM received in Twitter?",
+      "email": "amarzulkifli88@gmail.com",
+      "plan": "Small Team V10 - Monthly",
+      "date": "2023-02-23"
+    },
+    {
+      "id": "3566121e-1f7a-81bc-92fa-eda54a470c1a",
+      "name": "Can my account be changed to Content Scheduler even though i manage the account. My posts need to be approved.",
+      "body": "Can my account be changed to Content Scheduler even though i manage the account. My posts need to be approved.",
+      "email": "breanna.aussel@astris-pme.com.au",
+      "plan": "Small - Team - V5",
+      "date": "2022-02-06"
+    },
+    {
+      "id": "3566121e-1f7a-81be-af82-fd119cd2da10",
+      "name": "An option to add alt text to images for accessibility",
+      "body": "Adding alt text is important for accessibility. Without alt text, audiences that use screen readers have no context of what images display.  Adding an option to edit the alt text of an image can helps brands that use SocialPilot to make their social content more accessible.  Thank you! Love the new update btw.",
+      "email": "henningh@groowp.com",
+      "plan": "Small - Team - V5",
+      "date": "2022-04-04"
+    },
+    {
+      "id": "3566121e-1f7a-81c3-b621-e87a5c20b0f1",
+      "name": "Would love to see hashtag collections in two ways. Organization/Agency wide hashtags collections and brand-specific hashtag collections.",
+      "body": "If you are an agency that is vertical specific...like laundry (in our case) or hospitality/restaurant, craft beer, etc. there are industry hashtags that would apply to all of your clients. So being able to easily pull from these \"organization\" lists would be awesome. Secondly, having client/brand specific hashtag collections that could be available or defaulted to that group's post would be awesome too.",
+      "email": "trey@spynr.com",
+      "plan": "Agency - V5",
+      "date": "2021-08-19"
+    },
+    {
+      "id": "3566121e-1f7a-81c4-94bf-e8ab9ebb6e6e",
+      "name": "Hi Rachel,\n\nI recently converted to a paid account on SocialPilot but then reali...",
+      "body": "Hi Rachel,\n\nI recently converted to a paid account on SocialPilot but then realized you didn't have Grid View for Instagram so I haven't been able to utilize the platform. Can you please refund me?\n\nThank you,\nJulee\n\n\n\nOn Sat, Apr 22, 2023 at 10:23\u202fAM Rachel From SocialPilot &lt;support@socialpilot.co&gt; wrote:\n\n\n\n\n\n\nHi Julee,\nYour SocialPilot plan has been cancelled but I am curious to know what went wrong. Also letting you know that you will be able to continue using your account till your subscription renewal date.\nI understand that you had some problems using SocialPilot. Could you please elaborate for me? I will be happy to take you through any detail.\nWhere are you stuck? Let me know.\nTalk with us\nYou can even respond back to this email with your problem and I will help you get comfortable with the product.\nBest regards,\nRachel Moore\n\n\n\n\n\n\n\n\n\nSocialPilot Technologies Inc., 340 S Lemon Ave, Walnut, CA 91789, United States | Unsubscribe\n\n\n\n\n\n\n\n\n--\n\n\n\n\n\n\n\nJulee Ho\nFounder &amp; Photographer\n\n\nwww.juleeho.com",
+      "email": "julee@juleeho.com",
+      "plan": "Professional V10 - Monthly",
+      "date": "2023-04-24"
+    },
+    {
+      "id": "3566121e-1f7a-81c5-92c0-d52a3b909327",
+      "name": "Can this feature be made available? We currently don't see this in the post crea...",
+      "body": "Can this feature be made available? We currently don't see this in the post creation screen.",
+      "email": "support@rightjobsolutions.com",
+      "plan": "",
+      "date": "2022-07-07"
+    },
+    {
+      "id": "3566121e-1f7a-81c5-bc0d-c13e4f2598eb",
+      "name": "*Storing/suggesting hashtags for each group/client *Suggesting best times to post for each social channel *video immediately uploads without the title of it instead of the caption",
+      "body": "",
+      "email": "anna@ljpdigitalmarketing.com",
+      "plan": "Small - Team - V5",
+      "date": "2022-04-27"
+    },
+    {
+      "id": "3566121e-1f7a-81c6-9133-e608608a6188",
+      "name": "Can we schedule FB reels using SocialPilot?",
+      "body": "Can we schedule FB reels using SocialPilot?",
+      "email": "eljean@brookeandbelle.com",
+      "plan": "",
+      "date": "2022-08-12"
+    },
+    {
+      "id": "3566121e-1f7a-81cb-9abf-df87d7a22a18",
+      "name": "Be able to save posts for reuse.",
+      "body": "I have multiple posts that I want to schedule individually over and over.",
+      "email": "bruce@lvchairyoga.com",
+      "plan": "Professional V8 - Monthly",
+      "date": "2022-08-20"
+    },
+    {
+      "id": "3566121e-1f7a-81ce-aea4-d503211648c5",
+      "name": "Hi there, I can't see the draft post a team member added. Can you please advise?...",
+      "body": "Hi there, I can't see the draft post a team member added. Can you please advise? Thank you.",
+      "email": "info@benangel.co",
+      "plan": "",
+      "date": "2023-06-08"
+    },
+    {
+      "id": "3566121e-1f7a-81d2-b42f-fea6a842d79c",
+      "name": "An option to upload PDF files for LinkedIn.",
+      "body": "Hi, so for LinkedIn posts, carousel posts are added as a PDF for a cleaner view. But the option of uploading a PDF is not available here. Kindly add this feature for easier usage.",
+      "email": "reshma@scaleitright.com",
+      "plan": "Small - Team - V5",
+      "date": "2022-05-23"
+    },
+    {
+      "id": "3566121e-1f7a-81d3-ab81-e8fbedb86118",
+      "name": "I want to know if Ican download multiple images or a pdf to linkedin, to make it...",
+      "body": "I want to know if Ican download multiple images or a pdf to linkedin, to make it look like a carousel. And if I can schedule Instagram Stories",
+      "email": "annabel@denieuwegevers.nl",
+      "plan": "",
+      "date": "2022-07-14"
+    },
+    {
+      "id": "3566121e-1f7a-81d6-a218-c663c0338d47",
+      "name": "Hey There \nI'd like to whitelabel this software and I need a Zapier integration...\nLooking forward to hear from you!\n\nKind regards Tim",
+      "body": "Where exactly can input my logo and customise the domain?",
+      "email": "tim.scheuer@web3d-solutions.com",
+      "plan": "Agency+ V10 - Monthly",
+      "date": "2023-02-27"
+    },
+    {
+      "id": "3566121e-1f7a-81d7-8215-da75aa1633d2",
+      "name": "To have a post happen as per a recurring schedule. Also to be able to go back through the history of posts and repost",
+      "body": "Don't want to create manual systems when everything comes in here. Not all content needs to be fresh. Some is evergreen and can be recycled.",
+      "email": "michelle@goodtradingco.com.au",
+      "plan": "Small Team V3 - $600/Year - 50 Accounts",
+      "date": "2022-01-31"
+    },
+    {
+      "id": "3566121e-1f7a-81d7-9f6a-f42809d4c690",
+      "name": "To be able to upload PDF's directly to Linkedin.",
+      "body": "",
+      "email": "lorenzo@bloq.it",
+      "plan": "Small Team V3 - $50/Month - 50 Accounts",
+      "date": "2022-05-05"
+    },
+    {
+      "id": "3566121e-1f7a-81d8-8158-c8232ae0cbc1",
+      "name": "Hi just a quick question we are currently using Contentcal and have SocialPilot ...",
+      "body": "Hi just a quick question we are currently using Contentcal and have SocialPilot on test at the moment. Is there any way we could get our exported content into the content library? It's probably going to be in CSV format one we have everything exported.\n\nThanks, \nAndrew Bell",
+      "email": "andrew.bell@wrigleys.co.uk",
+      "plan": "",
+      "date": "2023-02-22"
+    },
+    {
+      "id": "3566121e-1f7a-81da-98b7-da31908d0679",
+      "name": "Hi, I can't see twitter analytics is there any issue?\nI am trying to get a month...",
+      "body": "Hi, I can't see twitter analytics is there any issue?\nI am trying to get a month report and it is impossible. Could you help me?\nThanks",
+      "email": "info@asesorpublicitario.com",
+      "plan": "Small Team V3 - $600/Year - 50 Accounts",
+      "date": "2023-07-03"
+    },
+    {
+      "id": "3566121e-1f7a-81db-9a0d-fbdf7d3bf8ec",
+      "name": "To add in a feature to schedule LinkedIn carousel posts.",
+      "body": "",
+      "email": "marketing@frenkeltopping.co.uk",
+      "plan": "Small Team - Yearly - V5",
+      "date": "2023-01-31"
+    },
+    {
+      "id": "3566121e-1f7a-81de-ad7f-cdd337360748",
+      "name": "when will you start offering posting to threads?",
+      "body": "when will you start offering posting to threads?",
+      "email": "hello@krakn.digital",
+      "plan": "Agency V8 - Monthly",
+      "date": "2023-07-06"
+    },
+    {
+      "id": "3566121e-1f7a-81e1-950d-d55e1fbced3e",
+      "name": "1. Frequently used client handles - a list of frequently used @for contacts, currently have them all on a spreadsheet to copy and paste. These would be setup so you can add the handles for facbook, twitter, instagram etc as they aren't always the same.2. Code snippets / templates. Reusable content templates for styles that are used over and over eg. contact details that are added to a post, or a certain style for \"testimonials\" so just the content to change.3. Content calendar - sample content calendar containing all national days, popular public holidays etc, similar to loomly, so you can just click on one to create content for that day.4. Quick calendar. Looking at the posts in calendar view. To have the ability to quickly populate the calendar by adding a post title and save as draft. The team can then see when posts are to be fully created for. Posts only seem to show up here when scheduled or published.5. Admin as part of a team. At the moment when i create posts for a client i have to logout and log back in as a content creator team member in order for the approval system to work. I create posts for my own business as well so this involves me then having to logout and in all the time.",
+      "body": "Streamline the process and make i quicker to create posts.",
+      "email": "will@winkcreative.co.uk",
+      "plan": "Small Team - Yearly - V5",
+      "date": "2022-03-14"
+    },
+    {
+      "id": "3566121e-1f7a-81e7-b295-e315dbb1a02c",
+      "name": "To allow more than 10 images per post",
+      "body": "To allow more than 10 images per post ",
+      "email": "kay@novadms.co.za",
+      "plan": "Agency - V5",
+      "date": "2023-03-23"
+    },
+    {
+      "id": "3566121e-1f7a-81e9-b722-d7ba24f4fe89",
+      "name": "Instagram Collaborator. Feature exists in Instagram already. It is tagging another account that sends them an invite to be a collaborator and if accepted that post will show up on their profile grid and followers feed. It is a good way to leverage audiences.",
+      "body": "There isn't an option to tag an Instagram collaborator. This is an issue that might have us looking for other options. We aren't posting as much as we want from Social Pilot. We have to do the collabs on mobile which take more time and ruins the flow that Social Pilot offers. ",
+      "email": "ryan.provstgaard@ionsolar.com",
+      "plan": "Team Member",
+      "date": "2023-03-23"
+    },
+    {
+      "id": "3566121e-1f7a-81ea-8e16-f8a1f9dc45c1",
+      "name": "I would like to be able to post PDF documents to LinkedIn directly from SocialPilot.",
+      "body": "Scheduling the posting of white papers, case studies, and spec sheets",
+      "email": "alazar.semere@tridon.com",
+      "plan": "Professional V1",
+      "date": "2022-08-15"
+    },
+    {
+      "id": "3566121e-1f7a-81ed-8919-dc9e3f7fa2b8",
+      "name": "Please add additional email accounts to our account so our accounting department can receive invoices directly.",
+      "body": "We would like to have our accounting department receive your invoices directly.",
+      "email": "tom@united.gr",
+      "plan": "Professional V1",
+      "date": "2022-06-20"
+    },
+    {
+      "id": "3566121e-1f7a-81ee-9642-dc6b288cf405",
+      "name": "I already stated when I canceled that SocialPilot was a service that I am not ab...",
+      "body": "I already stated when I canceled that SocialPilot was a service that I am not able to use as a Creator account, being that Social Pilot requires a Business account. I am not going to convert my account to a Business one as I would lose access to many features that Instagram provides and would also not accurately be portraying myself on the platform. I've gone ahead with an insights service that supports the type of account I use. \n\nThanks!\n\n\n\nOn Wed, Apr 12, 2023 at 6:00\u202fPM Rachel From SocialPilot &lt;support@socialpilot.co&gt; wrote:\n\n\n\n\n\n\n\nHi Shawn,\nIt looks like there's something wrong and I'd like to know if it's something that I can help with.\nYou started your trial for SocialPilot but never moved forward from there. If you don't mind, can you tell me about what went wrong?\nYour feedback matters to us and it will help us with future updates for the product.\nLooking forward to hearing from you.\nBest regards,\nRachel Moore\n\nRestart your trial and test all the different features of SocialPilot. Have you tried scheduling your Instagram First Comment?\n\n\n\n\n\n\n\n\n\n\n\nSocialPilot Technologies Inc., 340 S Lemon Ave, Walnut, CA 91789, United States | Unsubscribe",
+      "email": "shawnpavlas@gmail.com",
+      "plan": "Downgrade",
+      "date": "2023-04-13"
+    },
+    {
+      "id": "3566121e-1f7a-81ef-baf6-d2e18211e32d",
+      "name": "Be able to add location to facebook posts?!",
+      "body": "You can add the location on twitter & insta but not facebook!",
+      "email": "hello@muddyprintsmarketing.co.uk",
+      "plan": "Small Team V8 - Monthly",
+      "date": "2023-05-11"
+    },
+    {
+      "id": "3566121e-1f7a-81fc-86eb-dc614cf2cd71",
+      "name": "Are you able to bulk schedule videos for reels or just images?",
+      "body": "Are you able to bulk schedule videos for reels or just images?",
+      "email": "darbeyg@hofferfurniture.com",
+      "plan": "Downgrade",
+      "date": "2023-03-09"
+    },
+    {
+      "id": "3566121e-1f7a-81ff-a230-ccbe7f65b60a",
+      "name": "Please add a direct story post function to Insta and Facebook",
+      "body": "The reminder is very time consuming.",
+      "email": "info@frontier.vet",
+      "plan": "Professional V9 - Yearly",
+      "date": "2023-02-24"
+    }
+  ],
+  "taxonomy": {
+    "features": [],
+    "platforms": []
+  }
+}
